@@ -1,0 +1,14 @@
+{
+  "name": "rest-api-fundamentals",
+  "version": "1.0.0",
+  "description": "Hands-on REST API concepts and practical implementation using Node.js and Express",
+  "private": true,
+  "main": "12-practical-project/server.js",
+  "scripts": {
+    "start": "node 12-practical-project/server.js",
+    "dev": "node --watch 12-practical-project/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
